@@ -6,14 +6,14 @@ keep_vars = true
 [observability]
 enabled = true
 
-#[[d1_databases]]
-#binding = "db"			# D1 binding name; do not change
-#database_name = ""		# D1 database name
-#database_id = ""		# D1 database id
+[[d1_databases]]
+binding = "db"
+database_name = "yiboot"
+database_id = "a37b0ed2-df07-40e6-bda8-f41eb5bd4a54"
 
-#[[kv_namespaces]]
-#binding = "kv"			# KV binding name; do not change
-#id = ""					# KV namespace id
+[[kv_namespaces]]
+binding = "kv"
+id = "2625eb3657b843baad0523dfe69d5183"
 
 #[[r2_buckets]]
 #binding = "r2"			# R2 binding name; do not change
@@ -47,13 +47,10 @@ new_sqlite_classes = ["MailHub"]
 
 
 [vars]
-#ai_model = ""			# AI model; defaults to @cf/meta/llama-3.1-8b-instruct-fast
-#analysis_cache = false			# Enable analytics cache
-#orm_log = false			# SQL logging
-#domain = []				# Mail domains; multiple allowed, e.g. ["example1.com","example2.com"]
-#admin = ""					# Admin email, e.g. admin@example.com
-#password = ""				# Admin password; used on init if the admin user does not exist
-#jwt_secret = ""			# JWT secret; any random string
+domain = ["yiboot.top"]
+admin = "admin@yiboot.top"
+password = "Cm1fRf25kE9"
+jwt_secret = "f51624619c00349d01df8703acd2578d213c0584de41dc8c"
 
 [build]
 command = "pnpm --prefix ../mail-vue install && pnpm --prefix ../mail-vue run build"
